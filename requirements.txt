@@ -1,0 +1,13 @@
+# Core scientific stack
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+
+# Jupyter (optional, but handy for notebooks/experiments)
+jupyter
+notebook
+
+# Infineon Radar SDK (install manually since wheel file is local to SDK package)
+# Replace the path/filename below with the exact one from the SDK download
+# Example: pip install "C:\path\to\ifxradarsdk-1.6.0-cp311-cp311-win_amd64.whl"
+# ifxradarsdk
